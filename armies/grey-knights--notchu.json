@@ -14595,7 +14595,7 @@
           "XmlUI": ""
         },
         {
-          "GUID": "c9d51b",
+          "GUID": "d6f41b",
           "Name": "Custom_Model",
           "Transform": {
             "posX": 11.9524784,
@@ -14608,8 +14608,8 @@
             "scaleY": 1,
             "scaleZ": 1
           },
-          "Nickname": "Justicar",
-          "Description": "# Photoscanned by Seaborne",
+          "Nickname": "Terminator Justicar",
+          "Description": "unit: Grey Knights Terminator Squad\n# Photoscanned by Seaborne",
           "GMNotes": "",
           "AltLookAngle": {
             "x": 0,
